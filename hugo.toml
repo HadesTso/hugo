@@ -1,4 +1,4 @@
-baseURL = "https://hades-tso.github.io/hugo/"
+baseURL = "https://hadestso.github.io/hugo/"
 locale = "zh-CN"
 defaultContentLanguage = "zh"
 title = "Hades Tso · 技术博客"

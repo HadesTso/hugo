@@ -1,0 +1,14 @@
+# Hugo 构建产物
+/public/
+/resources/
+.hugo_build.lock
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+*.swp
+
+# 环境与密钥
+.env
+.env.*
+!.env.example

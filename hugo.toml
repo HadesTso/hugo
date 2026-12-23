@@ -1,0 +1,78 @@
+baseURL = "https://hades-tso.github.io/hugo/"
+locale = "zh-CN"
+defaultContentLanguage = "zh"
+title = "Hades Tso · 技术博客"
+theme = "PaperMod"
+enableRobotsTXT = true
+enableGitInfo = true
+enableEmoji = true
+summaryLength = 40
+timeZone = "Asia/Shanghai"
+copyright = "© 2026 Hades Tso"
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  description = "后端与数据方向的个人技术博客：Go 数据管道、PHP 协程后台、广告投放业务与概率玩法实现。"
+  author = "Hades Tso"
+  defaultTheme = "auto"
+  disableLandingPageButton = false
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowToc = true
+  TocOpen = false
+  ShowPostNavLinks = true
+  ShowCodeCopyButton = true
+  ShowRssButton = true
+  ShowFullTextInRSS = true
+  DisplayFullLangName = true
+  mainSections = ["posts"]
+  [params.profile]
+    title = "Hades Tso"
+    subtitle = "后端 / 数据管道 / 广告投放"
+    [params.profile.mode]
+      icon = "fas fa-user"
+      desc = "7 年后端与数据经验"
+  [params.footer]
+    [params.footer.params]
+      showCopyright = true
+      showPoweredBy = false
+      showGitHubLink = true
+
+[menu]
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+    [menu.main.params]
+      icon = "fa-solid fa-newspaper"
+  [[menu.main]]
+    name = "项目"
+    url = "/projects/"
+    weight = 20
+    [menu.main.params]
+      icon = "fa-solid fa-diagram-project"
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 30
+    [menu.main.params]
+      icon = "fa-solid fa-circle-info"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+    style = "github"
+    lineNos = false
+    tabWidth = 4
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
